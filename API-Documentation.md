@@ -67,6 +67,22 @@ There are several possible returned values, ranging from:
 - str : If `boolean` was set to True, then an integer-value string will be returned
 - str : A `"400"` (Bad Request) will be returned if `path` is not specified. **DO TAKE NOTE THAT THE RETURN CODE WILL NOT BE 400.
 
+Example Query:
+```
+>>> import requests
+>>> r = requests.get("http://localhost:1901/get?path=default&returnint=True") # Path exists
+>>> r.text
+"0"
+>>> r = requests.get("http://localhost:1901/get?path=default") # Path exists
+>>> r.json()
+{"sample_value":"The value does get returned! Cool!"}
+>>> r = requests.get("http://localhost:1901/get?path=test&returnint=True") # Path does not exist
+>>> r.text
+"1"
+>>> r = requests.get("http://localhost:1901/get?path=test") # Path does not exist
+>>> r.json()
+{}
+```
 ###/edit
 
 
