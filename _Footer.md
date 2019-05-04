@@ -1,0 +1,1 @@
+XtremeDB is a Open source database software developed by [IngeniousApplications](https://ingeniousapps.net). Support us by [donating to us](https://patreon.com/eltontay11) so that we can keep our services running!
