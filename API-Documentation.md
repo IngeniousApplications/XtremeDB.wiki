@@ -28,7 +28,29 @@ requests.get("http://localhost:1901?path=users/main/token")
 
 `/paths`
 View database paths
+Data returned from this endpoint is not meant for a program to be able to comprehend. This should be used for debugging purposes only.
+Example return value:
+```
+Folder PATH listing for volume XtremeCoder OS
+Volume serial number is ######## ####:####
+C:\...\MAINDB\STORAGE_DATA
+    default.xdb
+    
+No subfolders exist 
+```
+
+`/tree`
+View database tree
+Example return value:
+```
+default
+default-abc
+default-abc-def
+default-abc-ghi
+perms
+perms-v2
+``` 
 `/get`
 `/edit`
 
-`/tree`
+
