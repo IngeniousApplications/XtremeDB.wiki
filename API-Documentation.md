@@ -97,7 +97,13 @@ Example Query:
 >>> r = requests.get("http://localhost:1901/get?path=test") # Path does not exist
 >>> r.json()
 {}
+>>> r = requests.get("http://localhost:1901/get") # Path is not specified
+>>> r.text
+"400"
 ```
 ### /edit
+Edit / Create the data for a group. **THIS IS A POST ENDPOINT.**
+
+**If the attempted access group is non-existent, then a group will be automatically created.**
 
 
