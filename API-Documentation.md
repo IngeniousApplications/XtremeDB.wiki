@@ -11,7 +11,7 @@ In every query to the database, the following request headers must be present:
 Arguments are passed into the db through the `?` html symbol. For example, passing `path` into the query:
 
 ```
-requests.get("http://localhost:1901?path=default/data")
+requests.get("http://localhost:1901?path=default-data")
 ```
 
 ## Storage Data
@@ -22,7 +22,7 @@ An attempt to access a undefined group will end up automatically creating a new 
 
 Accessing the path users/main/token will look something like this:
 ```
-requests.get("http://localhost:1901?path=users/main/token")
+requests.get("http://localhost:1901?path=users-main-token")
 ```
 ## Endpoints
 
