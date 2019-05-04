@@ -17,9 +17,8 @@ requests.get("http://localhost:1901?path=default/data")
 ## Storage Data
 
 In XDB, Files are stored in storage groups. Storage Groups (aka path) can have sub-groups, sub-sub-groups, etc.
-Each Main storage group have different database storage files to prevent a huge database size.
+Each storage group have different database storage files to prevent a huge database size.
 An attempt to access a undefined group will end up automatically creating a new group with the name stated.
-Each .xdb file will have a maximum file size of 10mb. If the file size is exceed, a new .xdb file will automatically be created and extended to prevent overflooding.
 
 Accessing the path users/main/token will look something like this:
 ```
