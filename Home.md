@@ -23,4 +23,4 @@ However, XtremeDB (XDB) is very different from other Databases, for example:
 - The Python Library that comes along with XDB **supports async too**.
 
 
-If you are developing in a different language and would like to help design a library (API Wrapper) for XtremeDB, please do so! Create a folder with the name <language>-<libname> and upload it (send a PR) into the main directory on github and your work will be reviewed ASAP!
+If you are developing in a different language and would like to help design a library (API Wrapper) for XtremeDB, please do so! Create a folder with the name <language>-<libname>, send it to eltontay11@gmail.com in a .zip file and we will review and upload it to github! **Please include documentation too.**
