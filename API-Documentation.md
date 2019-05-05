@@ -106,4 +106,10 @@ Edit / Create the data for a group. **THIS IS A POST ENDPOINT.**
 
 **If the attempted access group is non-existent, then a group will be automatically created.**
 
+### /group_mgr
+Manage DB Groups, eg. Delete / Rename
+
+### /list_subgroups
+List subgroups of a given group
+
 
